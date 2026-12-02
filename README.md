@@ -24,3 +24,15 @@ Learning the fundamentals of Git and GitHub.
 
 mithilesh
 
+
+
+
+
+\## Learning Outcomes
+
+\- Understanding Git version control
+
+\- Practising Git commits
+
+\- Learning GitHub repository management
+
